@@ -354,3 +354,22 @@ img:hover{
     height:220px;
 
 }
+.momento{
+    text-align:center;
+    margin:40px auto;
+    max-width:700px;
+}
+
+.momento img{
+    width:100%;
+    max-width:450px;
+    border-radius:18px;
+    box-shadow:0 0 25px rgba(255,255,255,.15);
+}
+
+.momento p{
+    margin-top:15px;
+    font-size:18px;
+    font-style:italic;
+    line-height:1.6;
+}
